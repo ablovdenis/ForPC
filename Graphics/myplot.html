@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed"></script>
+</head>
+<body>
+<div id="vis"></div>
+<script type="text/javascript">
+  var spec = {"$schema":"https://vega.github.io/schema/vega-lite/v4.json","data":{"values":[{"t":1,"x(t)":0.7391507223372722},{"t":2,"x(t)":0},{"t":3,"x(t)":9.12531755971941e-3},{"t":4,"x(t)":0},{"t":5,"x(t)":1.1826411557396355e-3},{"t":6,"x(t)":0},{"t":7,"x(t)":3.0785119630873483e-4},{"t":8,"x(t)":0},{"t":9,"x(t)":1.126582414780174e-4},{"t":10,"x(t)":0}]},"encoding":{"x":{"field":"t","type":"quantitative"},"y":{"field":"x(t)","type":"quantitative"}},"mark":{"type":"bar","width":2}};
+  vegaEmbed('#vis', spec).then(function(result) {
+  // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+  }).catch(console.error);
+</script>
+</body>
+</html>
